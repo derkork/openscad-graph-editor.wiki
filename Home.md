@@ -1,1 +1,1 @@
-Welcome to the openscad-graph-editor wiki!
+If you encounter problems first check the [[FAQ]].
