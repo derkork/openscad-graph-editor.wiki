@@ -1,6 +1,6 @@
 ## I cannot open the app on OSX, it says it is damaged
 
-Apple doesn't like apps which are not going through their App store. To fix this first unzip the application in the `Downloads` folder, then run the following command in a Terminal in your `Downloads` folder is located.
+Apple doesn't like apps which are not going through their App store. To fix this first unzip the application in the `Downloads` folder, then run the following commands in a Terminal:
 
 ```bash
 cd ~/Downloads
